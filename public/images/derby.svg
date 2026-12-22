@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Burnished Tan / Mahogany Leather Derby Shoe -->
+  <path d="M140 375 C175 375 215 398 250 380 L282 355 C325 390 385 430 455 448 C482 456 488 478 482 505 L138 505 L138 375 Z" fill="#8B4513"/>
+  <line x1="278" y1="364" x2="328" y2="404" stroke="#5C2D0C" stroke-width="2.5"/>
+  <line x1="286" y1="378" x2="300" y2="372" stroke="#F59E0B" stroke-width="2.5"/>
+  <line x1="302" y1="390" x2="316" y2="384" stroke="#F59E0B" stroke-width="2.5"/>
+  <line x1="318" y1="402" x2="332" y2="396" stroke="#F59E0B" stroke-width="2.5"/>
+  <path d="M135 505 L485 505 L485 524 L250 524 L250 538 L135 538 Z" fill="#1A1410"/>
+</svg>

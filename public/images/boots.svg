@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Rich Cognac Brown Handcrafted Chelsea Boots -->
+  <path d="M210 230 L328 230 L338 415 C342 455 375 475 445 492 C475 500 482 522 478 545 L205 545 L205 230 Z" fill="#7C3F1D"/>
+  <path d="M250 250 L294 250 L296 392 C296 410 250 410 250 392 Z" fill="#4A2511"/>
+  <rect x="210" y="205" width="16" height="28" fill="#D97706"/>
+  <path d="M202 545 L480 545 L480 568 L322 568 L322 582 L202 582 Z" fill="#1A1410"/>
+</svg>

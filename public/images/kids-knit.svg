@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="585" rx="115" ry="14" fill="url(#shadow)"/>
+  <!-- Mini Merino Crewneck -->
+  <path d="M248 210 Q300 245 352 210 L405 232 L442 440 L400 448 L374 300 L374 548 L226 548 L226 300 L200 448 L158 440 L195 232 Z" fill="#262626"/>
+  <!-- Ribbed Collar & Hem -->
+  <path d="M248 210 Q300 248 352 210" stroke="#141414" stroke-width="10" fill="none"/>
+  <rect x="226" y="522" width="148" height="26" fill="#1C1C1C"/>
+</svg>

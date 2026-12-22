@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="692" rx="135" ry="18" fill="url(#shadow)"/>
+  <!-- Architectural Overcoat -->
+  <path d="M235 148 L268 134 L332 134 L365 148 L432 186 L458 478 L412 486 L392 268 L398 665 L202 665 L208 268 L188 486 L142 478 L168 186 Z" fill="#141414"/>
+  <!-- Lapels -->
+  <path d="M268 134 L300 286 L246 218 L235 148 Z" fill="#1F1F1F"/>
+  <path d="M332 134 L300 286 L354 218 L365 148 Z" fill="#242424"/>
+  <!-- Collar notch & center seam -->
+  <path d="M300 286 L300 665" stroke="#2D2D2D" stroke-width="1.5"/>
+  <path d="M268 134 Q300 156 332 134" stroke="#333333" stroke-width="1.5" fill="none"/>
+  <!-- Welt Pockets -->
+  <line x1="224" y1="422" x2="274" y2="422" stroke="#2E2E2E" stroke-width="2.5"/>
+  <line x1="326" y1="422" x2="376" y2="422" stroke="#2E2E2E" stroke-width="2.5"/>
+  <!-- Concealed buttons -->
+  <circle cx="290" cy="342" r="3" fill="#2A2A2A"/>
+  <circle cx="290" cy="402" r="3" fill="#2A2A2A"/>
+  <circle cx="290" cy="462" r="3" fill="#2A2A2A"/>
+</svg>

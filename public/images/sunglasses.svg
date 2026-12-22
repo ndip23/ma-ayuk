@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="480" rx="165" ry="14" fill="url(#shadow)"/>
+  <!-- Temple Arms (Perspective) -->
+  <path d="M142 365 L182 328 L230 328" stroke="#1E1E1E" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M458 365 L418 328 L370 328" stroke="#1E1E1E" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- Architectural Acetate Frame -->
+  <rect x="128" y="352" width="148" height="86" rx="6" fill="#0E0E0E"/>
+  <rect x="324" y="352" width="148" height="86" rx="6" fill="#0E0E0E"/>
+  <!-- Bridge -->
+  <rect x="272" y="366" width="56" height="14" fill="#0E0E0E"/>
+  <!-- Smoked Lenses -->
+  <rect x="140" y="364" width="124" height="62" rx="3" fill="#222222"/>
+  <rect x="336" y="364" width="124" height="62" rx="3" fill="#222222"/>
+  <!-- Crisp Diagonal Studio Lens Reflection -->
+  <path d="M156 364 L184 364 L160 426 L140 426 Z" fill="#FFFFFF" fill-opacity="0.1"/>
+  <path d="M352 364 L380 364 L356 426 L336 426 Z" fill="#FFFFFF" fill-opacity="0.1"/>
+</svg>

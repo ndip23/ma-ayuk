@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="605" rx="145" ry="18" fill="url(#shadow)"/>
+  <!-- Handles -->
+  <path d="M236 305 L236 225 C236 190 364 190 364 225 L364 305" stroke="#141414" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Structured Calfskin Tote Body -->
+  <path d="M168 302 L432 302 L416 575 L184 575 Z" fill="#111111"/>
+  <!-- Side Gusset & Architectural Seam -->
+  <path d="M168 302 L184 575 L208 560 L196 302 Z" fill="#1C1C1C"/>
+  <path d="M432 302 L416 575 L392 560 L404 302 Z" fill="#181818"/>
+  <!-- Top Edge & Blind-Debossed Detail -->
+  <line x1="168" y1="302" x2="432" y2="302" stroke="#2E2E2E" stroke-width="2"/>
+  <rect x="275" y="346" width="50" height="6" fill="#1F1F1F"/>
+</svg>

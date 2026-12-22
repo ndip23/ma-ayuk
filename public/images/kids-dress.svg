@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Junior Vibrant Gold & Terracotta Ankara Dress -->
+  <path d="M246 196 L264 196 L264 252 L336 252 L336 196 L354 196 L364 310 L414 598 L186 598 L236 310 Z" fill="#D97706"/>
+  <rect x="234" y="310" width="132" height="18" fill="#1A1410"/>
+  <path d="M196 540 L404 540 L414 598 L186 598 Z" fill="#B85332"/>
+  <circle cx="260" cy="430" r="18" stroke="#1A1410" stroke-width="3" fill="none"/>
+  <circle cx="340" cy="430" r="18" stroke="#1A1410" stroke-width="3" fill="none"/>
+</svg>

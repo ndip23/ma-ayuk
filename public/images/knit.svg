@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="602" rx="110" ry="14" fill="url(#shadow)"/>
+  <!-- Merino Turtleneck -->
+  <rect x="262" y="138" width="76" height="58" rx="4" fill="#181818"/>
+  <path d="M262 194 L210 218 L148 480 L190 490 L224 295 L224 565 L376 565 L376 295 L410 490 L452 480 L390 218 L338 194 Z" fill="#111111"/>
+  <!-- Fine Rib Texture Lines -->
+  <g stroke="#222222" stroke-width="1">
+    <line x1="245" y1="220" x2="245" y2="565"/>
+    <line x1="265" y1="205" x2="265" y2="565"/>
+    <line x1="285" y1="200" x2="285" y2="565"/>
+    <line x1="300" y1="200" x2="300" y2="565"/>
+    <line x1="315" y1="200" x2="315" y2="565"/>
+    <line x1="335" y1="205" x2="335" y2="565"/>
+    <line x1="355" y1="220" x2="355" y2="565"/>
+  </g>
+  <!-- Collar fold -->
+  <line x1="262" y1="166" x2="338" y2="166" stroke="#262626" stroke-width="1.5"/>
+  <!-- Hem rib -->
+  <rect x="224" y="538" width="152" height="27" fill="#181818"/>
+</svg>
