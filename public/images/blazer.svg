@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Emerald & Kente Gold Blazer -->
+  <path d="M232 170 L268 154 L332 154 L368 170 L432 204 L452 465 L408 472 L388 280 L388 575 L212 575 L212 280 L192 472 L148 465 L168 204 Z" fill="#065F46"/>
+  <!-- Gold Lapels -->
+  <path d="M268 154 L305 335 L238 242 L232 170 Z" fill="#047857"/>
+  <path d="M332 154 L295 335 L362 242 L368 170 Z" fill="#047857"/>
+  <!-- Kente Pocket Square & Gold Buttons -->
+  <polygon points="335,290 362,275 362,295" fill="#F59E0B"/>
+  <circle cx="272" cy="368" r="5" fill="#F59E0B"/>
+  <circle cx="328" cy="368" r="5" fill="#F59E0B"/>
+  <circle cx="272" cy="428" r="5" fill="#F59E0B"/>
+  <circle cx="328" cy="428" r="5" fill="#F59E0B"/>
+</svg>

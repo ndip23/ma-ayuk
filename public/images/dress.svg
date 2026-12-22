@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Vibrant Indigo & Gold Adire Silk Dress -->
+  <line x1="250" y1="140" x2="250" y2="220" stroke="#1E3A8A" stroke-width="4"/>
+  <line x1="350" y1="140" x2="350" y2="220" stroke="#1E3A8A" stroke-width="4"/>
+  <path d="M248 218 Q300 245 352 218 L376 345 Q358 430 392 675 L208 675 Q242 430 224 345 Z" fill="#1E3A8A"/>
+  <!-- Adire Gold & Sky Tie-Dye Motifs -->
+  <circle cx="275" cy="340" r="24" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <circle cx="325" cy="460" r="32" stroke="#93C5FD" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+  <circle cx="280" cy="575" r="28" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <path d="M235 410 Q300 440 365 410" stroke="#60A5FA" stroke-width="2" fill="none" opacity="0.6"/>
+</svg>

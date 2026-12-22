@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="305" cy="555" rx="175" ry="16" fill="url(#shadow)"/>
+  <!-- Junior Minimalist Court Sneaker -->
+  <path d="M148 370 C180 370 212 394 246 376 L278 356 C322 385 385 418 450 436 C474 444 480 468 476 492 L144 492 L144 370 Z" fill="#FAF9F5" stroke="#D4D3CE" stroke-width="1.5"/>
+  <!-- Contrast Heel Tab -->
+  <path d="M144 370 L178 370 L184 422 L144 422 Z" fill="#141414"/>
+  <!-- Cup Sole -->
+  <rect x="142" y="492" width="336" height="34" rx="4" fill="#EDEDEA" stroke="#D4D3CE" stroke-width="1.5"/>
+  <!-- Laces -->
+  <line x1="286" y1="370" x2="306" y2="366" stroke="#A3A3A3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="304" y1="382" x2="324" y2="378" stroke="#A3A3A3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="322" y1="394" x2="342" y2="390" stroke="#A3A3A3" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

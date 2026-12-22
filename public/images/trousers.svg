@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="698" rx="125" ry="16" fill="url(#shadow)"/>
+  <!-- Wide-Leg Pleated Trousers -->
+  <path d="M226 140 L374 140 L394 670 L312 670 L300 325 L288 670 L206 670 Z" fill="#222222"/>
+  <!-- Waistband -->
+  <rect x="226" y="140" width="148" height="28" fill="#1A1A1A"/>
+  <line x1="226" y1="168" x2="374" y2="168" stroke="#333333" stroke-width="1.5"/>
+  <!-- Front Pleats & Center Crease -->
+  <line x1="256" y1="168" x2="246" y2="670" stroke="#2E2E2E" stroke-width="1.5"/>
+  <line x1="344" y1="168" x2="354" y2="670" stroke="#2E2E2E" stroke-width="1.5"/>
+  <line x1="276" y1="168" x2="270" y2="270" stroke="#303030" stroke-width="1"/>
+  <line x1="324" y1="168" x2="330" y2="270" stroke="#303030" stroke-width="1"/>
+  <!-- Fly seam -->
+  <line x1="300" y1="168" x2="300" y2="285" stroke="#141414" stroke-width="1.5"/>
+</svg>

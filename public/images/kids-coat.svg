@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#1A1410" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1A1410" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)"/>
+  <ellipse cx="300" cy="632" rx="120" ry="14" fill="url(#shadow)"/>
+  <!-- Mini Tailored Wool Coat -->
+  <path d="M244 190 L272 178 L328 178 L356 190 L410 220 L430 445 L392 452 L378 292 L384 596 L216 596 L222 292 L208 452 L170 445 L190 220 Z" fill="#181818"/>
+  <path d="M272 178 L300 285 L252 242 L244 190 Z" fill="#222222"/>
+  <path d="M328 178 L300 285 L348 242 L356 190 Z" fill="#262626"/>
+  <circle cx="290" cy="340" r="3.5" fill="#333333"/>
+  <circle cx="290" cy="395" r="3.5" fill="#333333"/>
+  <circle cx="290" cy="450" r="3.5" fill="#333333"/>
+</svg>

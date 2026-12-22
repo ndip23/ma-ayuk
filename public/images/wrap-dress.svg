@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" fill="none">
+  <rect width="600" height="800" fill="#FDFBF7"/>
+  <!-- Vibrant Terracotta & Gold Ankara Wrap Dress -->
+  <path d="M242 152 L276 144 L300 262 L324 144 L358 152 L412 204 L424 385 L390 392 L374 260 L358 360 L398 662 L202 662 L242 360 L226 260 L210 392 L176 385 L188 204 Z" fill="#B85332"/>
+  <!-- Geometric Gold Border & Waist Sash -->
+  <path d="M210 620 L390 620 L398 662 L202 662 Z" fill="#D97706"/>
+  <path d="M220 641 L240 626 L260 641 L280 626 L300 641 L320 626 L340 641 L360 626 L380 641" stroke="#1A1410" stroke-width="3" fill="none"/>
+  <rect x="240" y="346" width="120" height="16" fill="#1A1410"/>
+  <path d="M332 360 L344 455" stroke="#1A1410" stroke-width="10" stroke-linecap="round"/>
+</svg>
